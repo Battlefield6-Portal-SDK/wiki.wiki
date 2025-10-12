@@ -1,4 +1,4 @@
-<h1 align="center">🎮 Battlefield 6 Portal SDK Wiki 🎮</h1>
+<h1 align="center">🎮 Battlefield 6 Portal SDK Wiki </h1>
 
 <p align="center">
   <strong>Your central hub for Battlefield 6 Portal SDK documentation, tutorials, and modding references.</strong><br>
