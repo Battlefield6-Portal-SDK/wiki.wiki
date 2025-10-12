@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+Welcome to the BF6 Portal SDK wiki!
