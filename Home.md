@@ -9,7 +9,7 @@
 
 ## 🚀 Quick Start
 Get started creating your first Portal experience in minutes:
-- 📘 [**Getting Started with Battlefield 6 Portal SDK**](./Getting-Started-with-Battlefield-6-Portal-SDK)
+- 📘 [**Getting Started with Battlefield 6 Portal SDK**](./🧭-Getting-Started-with-Battlefield-6-Portal-SDK)
 - 🧠 [**How to Select and Press UI Buttons**](./How-to-Select-and-Press-UI-Buttons)
 - 💾 [**Setup & Export Maps**](./Getting-Started-with-Battlefield-6-Portal-SDK#📤-step-4--export-your-map)
 - ⚙️ [**Add Logic & Scripting**](./Getting-Started-with-Battlefield-6-Portal-SDK#💻-step-5--add-gameplay-logic)
