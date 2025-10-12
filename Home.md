@@ -48,7 +48,7 @@ We welcome collaboration from anyone experimenting with the Battlefield 6 Portal
 
 ## 🧭 Navigation
 - [Home](./Home)  
-- [Getting Started Guide](./Getting-Started-with-Battlefield-6-Portal-SDK)   
+- [Getting Started Guide](./🧭-Getting-Started-with-Battlefield-6-Portal-SDK)  
 - [Contributing Guide (coming soon)](./Contributing)
 
 <hr>
